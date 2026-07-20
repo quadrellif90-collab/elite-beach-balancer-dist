@@ -1,0 +1,11 @@
+{
+  "product": "Elite Beach Balancer",
+  "version": "v1.0.0",
+  "notes": "Rilascio iniziale.",
+  "windows": {
+    "exe": "BeachBalancer.exe",
+    "updater": "EliteBeachBalancerUpdater.exe",
+    "release_url": "https://github.com/quadrellif90-collab/elite-beach-balancer-dist/releases/download/v1.0.0/BeachBalancer.exe",
+    "updater_url": "https://github.com/quadrellif90-collab/elite-beach-balancer-dist/releases/download/v1.0.0/EliteBeachBalancerUpdater.exe"
+  }
+}

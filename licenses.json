@@ -1,0 +1,606 @@
+{
+  "prodotto": "Elite Beach Balancer",
+  "versione": "1.0.0",
+  "licenze": {
+    "ELITE-GYR6-GP6E-WM93-KZUE": {
+      "firma": "74df72240374ea296595a4a38e0e821da61bced7aa0f0cf9701b3793ea9491f6",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-F8UV-S9PV-YMAY-SHLV": {
+      "firma": "c81381c3b990faa237d122c63ac786e7207ae3818c47e684bf70f0ed0cb70b2e",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-SLDX-F26S-3G8P-VXWM": {
+      "firma": "6f88e1a0c6ee538fd89f7a952660e6bc493d49f5ac0269add1b36009cf972937",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-TT64-UU6X-Q78D-XD64": {
+      "firma": "0894cb6967981cb4e86b36ef9e8c5f91802040d219abf8e757eec50afa851d4b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-CVX9-8C3K-6JG6-UFVB": {
+      "firma": "91c0f3abeb866dca9eedd463e461b5c1dff2b3a3718508487bdd7039436e65bd",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-YDZA-A4T6-B4ZX-V9GQ": {
+      "firma": "2d0aab2caec4460b0c265507ea2416071c7704439b9617e82e37f8568042b7af",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-68AX-25YJ-8UKJ-UC22": {
+      "firma": "21f9ff720ff79467cb2a9c853c89d3083aeb1192f5e5a0dd91339fb42208fa0b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-WRDQ-VN69-GSX2-BMWF": {
+      "firma": "2a6a53e31172ef46c0f61b367c66e06e7d4d160bfcdb2184c6001fcdd3596a6b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-KF8M-4YSX-XQ8M-WCBH": {
+      "firma": "80f6621cc1382b124e5dc2a14a82834951e8063342254ce7d493821e6fa1df52",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-SNZL-PHRP-HD8X-CBE6": {
+      "firma": "1b3b0f970e361babe272ece2b26ca8852b299d8b77cbe5218ab1a14e875b81f5",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-J9FK-2W38-24V9-XY8J": {
+      "firma": "3a5b974af003d71e37641809a7de03c0d442f7cff3700312dd424b44d5a4daf4",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-BFBN-9LKR-JWST-QFNK": {
+      "firma": "a1dd2eaf033467fb8cb3485f1c155be4743f5766c61e84c5d7ec69035d59d516",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-WCV4-36BC-LAJK-EHQW": {
+      "firma": "94fb273a5749c042457deb07ca8ad2ee7051f0f36de21917bde7e148dd925fa7",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-MRHN-EM7D-RBQT-AXFX": {
+      "firma": "fdc656a1d6ef488f0e0954314de05d9f13b13bfaa30fc0f626f8df37d4e37ea3",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-78TN-6G3W-PW7B-5CHX": {
+      "firma": "f7f0d25a29ebf61e374f9efa072768a985402f37affdb81e6ddf24caaf2b182d",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-9EHU-5BCG-ZRJ4-G9ZH": {
+      "firma": "c82c983ec40be49faf9d9ed62b7270799e8e55ad3ab59e653adc86352093ef94",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-ER4P-HQND-5KBQ-LREV": {
+      "firma": "f93e2fa30118174eacce8d362786e0517a922255e3a6b6a2745f5e95cabead9e",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-EW3J-FFP7-WKH4-ZMZ4": {
+      "firma": "779a8082c3a625a9aee3ff4be69b132b0362b3f11fff7d59c315e0ae5ba954de",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-5DLC-4JAR-U43J-336X": {
+      "firma": "7777ba7f64e531379f04a123d5bdd9f2c7a949e15187e19ce43fc248708b6120",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-XP6E-UDB5-ADFL-GFV6": {
+      "firma": "03a1e2ed879489763c91ba4b9b38fcf6ddf26055aafc9718491d8e08daebf55e",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-GV5W-JJ9R-DPMC-3NEE": {
+      "firma": "71a4966ba238730718158df5cde6135c5cc79bd947d4649346466df82966bad3",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-RADR-UHZR-M2LT-EP8G": {
+      "firma": "4897d443ac1edf95a9a1f898dceeb22b29d2548f56a117936c3ad01d049a6532",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-P5TV-ZD7D-4CKW-N6DX": {
+      "firma": "3d91ebf499eb9cabd3051638384fd0b88c87fc552810e20b0b1c5f02a0131ef3",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-5D47-FEYU-H4M3-PRAF": {
+      "firma": "de8ec9b1cfa9611a05b350ce4543bb1e8a0c750d1afe54245b1828923db67246",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-F4Y6-NMR8-XBLK-6Y7E": {
+      "firma": "8b7cc11363e39e5a79fa021d5670600cf5cdc04bb0248607b4f15dc580f1957f",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-J4MU-CL94-JYC8-PPSC": {
+      "firma": "3add578cb3aa2f1a8d0f97f4a64a8da213ef727888143babf3339be72f89ca30",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-8MKU-SYBS-TT9Q-NMEY": {
+      "firma": "6d6e13914dbd024b790edf099bc1df59e241ac8e778361cef408d7294c10b942",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-BMTE-EBPX-98KL-QZKR": {
+      "firma": "68d90e8a18e78baddbc36ff598ecb687ecc018fbb00ef62d2915e13d52e713c5",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-W2VP-5EJ2-6TFF-D7XG": {
+      "firma": "92f17eae12996c6019d7ca832863b32fccac7ba8b5f4ddf8cde0cbe915408c56",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-XQTJ-Q4LU-3VP2-DAMD": {
+      "firma": "bf12c24d3e95a15b0c6d1ca26842d491c9871bccd3f3838e644c3452d92b23eb",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-UN85-28B3-FCEL-VGGL": {
+      "firma": "84e2d457aa1ec5310951facfaa013fc45a7f6538bbabf0d4702139d9b5b404c3",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-VRD2-8GY5-UZKN-VMDV": {
+      "firma": "8d0deb558f1cdc1097b21ac2b9f193383eb89f967be89593883249a9542d8305",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-KTPS-KREC-RWCN-MQZ4": {
+      "firma": "55b2dae6696361614d7017e329bd019a17693bb934718b6bbf375552094af2ea",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-MGFJ-TKJB-C67E-LDDF": {
+      "firma": "7d540b5a631e6f51e1599b9a467edeb33a1dc1eed0c1094fe65c9b81cf0b3b19",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-YRHE-PAFW-HKZU-2R5F": {
+      "firma": "5148e800a3f3cbc16cb021e95cd73af368c45164e63306ff08467023105c2943",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-J2VQ-E333-RSUF-5G3B": {
+      "firma": "0620a2e0a4fff1afc2bde6cf443a85af45e83157cd0fc1aa2a565e4943c64890",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-DQ4G-GE4P-A2SA-EMEP": {
+      "firma": "6e9f771568771f8c38aad452743aa1955b3d73e701defa0f69613b18d1675f04",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-XRAU-LL52-3QWA-EBT8": {
+      "firma": "40e0493b187d715bbbe8d37030ef24388d9293099f1c003fd280051adcc4dcf1",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-LEQR-KUFD-QSBE-YSEU": {
+      "firma": "f543ce5592f4b7e503fe18a38d9bdb2f1cbb9e54394f76d165a5d66c4e91944c",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-27KV-GRPL-8TLG-G9LH": {
+      "firma": "701d73fb843423d8cc82520c5a858fb8626db218ca945f204e5d9a29ee10a606",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-L3PY-26R9-PJHL-E35J": {
+      "firma": "391c2c3b7325d95509f2331d93d3f530a063aa5fb939b3608c71adfb35d23593",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-EG9L-2Z79-5BMD-M82W": {
+      "firma": "6988605d52597c14181df412cd2c488d3dd4262b54e22ffdac4e20452cbf8c5f",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-5CY3-2JVS-R5Q2-7RAB": {
+      "firma": "a4201982d4c94aad5f75f88c9758fc71a3482e1b714e49c4f8d24f09c1ef83b2",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-EBA2-UY38-URB6-BQPG": {
+      "firma": "8c2ea49473f120769c18a2a7659b87dacc092e81edd042038b5a5b2e6ef20289",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-SV4S-9VCA-4VQM-L29F": {
+      "firma": "94929361cd7e14dfa75c8f4b9c23a690f0a2c3d1d97a31a5939b09554231a84d",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-M7CS-M4GK-PS9H-MPD9": {
+      "firma": "85fe0293c05317284e0173de85e98e23357bc01a3a68a0dc7663c010f96b2f1e",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-SY8U-HNDX-JNH8-FFXM": {
+      "firma": "0e47f83e5587d2826824ae8a15909383d43aadb48281572c3f0614fc8e98c084",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-VBTQ-5JPF-FVZ8-S6HL": {
+      "firma": "f2125d5c4d892cc31165ff0fb0224473a084e3e89f9098fb04d24ba7d4bae476",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-8BBX-PZSE-SFEY-G3BZ": {
+      "firma": "cee4fb2d3cc35c2ecfc6acbc5550be7d6031358d24be14231827a9d6b57b9ffb",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-L4WX-5X2C-EJD6-J2TQ": {
+      "firma": "5ce30f8264be510ab8337bb17177eb2daa9b131e6ebb6cb974a899382e6ae34a",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-VD4K-XJ9V-UJHN-FQBZ": {
+      "firma": "ca282c57c22a2ef09355618655ac029306a5689ec6e5cea486b2782aaf886b6b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-VXG5-N58X-L5LL-QVUT": {
+      "firma": "f5d2d59015c030a4fdeb2a6fb15e44fea72685322046184cb9b10f2075532f3e",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-C6D8-R9R4-MY7V-UFDV": {
+      "firma": "345ead55dd27fc094502a1b99ebd26f2cfbf3c428a58d50e97ff32e6b517fc25",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-P3G3-CYCY-XRAX-N9JN": {
+      "firma": "3af7b4b7591014dd0ea7900d75d6a86a7a8ce9b0541480b83798f203cabd6496",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-CALP-PR3K-X6WH-6VLX": {
+      "firma": "5cfba90d2f8648ee83f835eed8ff6bc2e6ce227f4631b06c420258808004418b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-ZBAA-4GEJ-ZCQ8-VBZK": {
+      "firma": "d5af5903ac278cbc5c914113ab4e7ff417121251036b5c80e3130ab5a3679ea8",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-JZLB-WFAT-UUJ7-AC5Z": {
+      "firma": "0cf73663cf4fcc864689bacad969f7b968071d4d5baee3de6761eefc6e6ee697",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-TJRB-T3XT-URK6-9NPC": {
+      "firma": "b61e4aef93ef0e43cbed791861feaa41723b4acd175c22a5bcfa39adbb692b8f",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-25QB-DJKE-62KN-36PZ": {
+      "firma": "5c79d7f7b91815729a48dbfae90cc497759791993986ba3c296ac0823c7a2720",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-NFFZ-R3CS-H8FK-7FDM": {
+      "firma": "183829cd222ebd84adbd1c0c8100261e4f170191af3832da1ed427b8bb0d59d5",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-2Z8J-MANN-2MM9-HXQD": {
+      "firma": "8f8d25ea1530111ba0b25732a907ffcaef15e68e19de00c1c44e0b74ef1f5f45",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-M39G-HADN-LJ67-3C5B": {
+      "firma": "72c635a221331315481fac917ad07614473b9c01657c23b9460b6cd13d5306eb",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-VESP-236Y-DKKN-WBCD": {
+      "firma": "4b97cb86b4c2005e62eca2af9079554889a1975ee2022d321c71b0b7c31f270d",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-CBHA-Y7DD-E6TK-CEGD": {
+      "firma": "48d00415ad9f1559049361018c595d7f984c23536685ba81ea6c522294bc2ff1",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-ZY9G-4HKY-DFBR-WNKZ": {
+      "firma": "5513a047029f6938f00dfc1c8d495d95bd19407aa700eb51f0391e8b44b3141b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-93T5-BNV5-BRUD-KSUS": {
+      "firma": "a13621cb90451edbc9febc4c6fd54f412fd3948f26bc32b8a78a7ce7215d819d",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-PTMM-GHBF-W27D-7XBB": {
+      "firma": "c0b65b30b28a53671885da87e9fc103ca06dd6b5258b355b4e7fcad726b312e8",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-HGBX-FRMY-QUGG-2QC3": {
+      "firma": "ecf61ce5c606c30dc4d53b9014030d0ff56742e19a6dc9f7f62424696367cd67",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-K2E4-GBLE-94V7-W25H": {
+      "firma": "6dd16d5feebce45b15eb76514ca9ae95144132d4c58ca7d97ebe489815fe01f6",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-23CG-4DFM-CJPH-K2PH": {
+      "firma": "6e454668965caa1df3bc65622c839f87b69088892e0adaa04538c013542106cd",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-L4VV-TJBA-FWJB-HZ7L": {
+      "firma": "72d74456155ff75822c88757b7ea8206a0810a0134516d4e6bc764aabf4a40d7",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-42TS-E6WJ-NVSM-JWDM": {
+      "firma": "335697321172d0055a43bc364433ccdbf92662b3050ccb2174f3b5a7f146c7fc",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-BM2V-EYZX-2MHB-YWBT": {
+      "firma": "c00b01fc59fc6ebefa8f2158db464d49625917f49e0e17ecc7c741a654b55a08",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-VUBA-ZQTW-KS8C-P9RS": {
+      "firma": "bcf6bff6e23aaf5bd0423bec0799b2d4ae2ad5fd2b3f98f7b1f46ab3a94619d2",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-M4F3-UYEP-GX9L-X2GD": {
+      "firma": "d77568058de4c86e8562ad3e40cc1fccea853850e2d090e7143e0c6fbac6e3fb",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-FDF7-AC32-W6P8-BXWJ": {
+      "firma": "d14691232b0235fb2d6b412c43a52ee514daadd042852498439ad23a7632801c",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-GPWX-UJKS-2HLM-Z2JT": {
+      "firma": "73b0b52f1a17ba6e240544c86e7f0122ddac667d361c963642e182c9a9442d21",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-HHZ5-GA3F-LA53-3M6G": {
+      "firma": "89bfa4f76b860496293153c50d7022771a1e4d48caf03ec4305142ccc3774cc1",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-KAF3-9RCD-232U-9XPB": {
+      "firma": "9c796bf762794f3c0a93ff89426501121e765bb56a809279a42407a25ab18972",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-R9UR-KHW6-T45T-LD4N": {
+      "firma": "6b5dc2890c79ce8ba519441f52324d89880fb70f9dab7cde9dfd945b51eaaf9a",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-Z4SX-9DD6-NRQL-76AQ": {
+      "firma": "8438e0831eb8ebd6f4817ea09dc9774dde3a3bb7559efbdcdd98eb118a067da2",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-KDUB-ZBJU-WKQQ-QBZ3": {
+      "firma": "fb56f87239f5032aaa1b5e6aae03c45c7414264c670b04af0cd7f72bc3094d75",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-2KBX-468Z-HU4X-HPT3": {
+      "firma": "bed5e5956ff689fe648d0b73ed36161a00dbdac60241c9465a2139da39cf77ee",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-A4Z3-NYJ5-BSBX-Z8XR": {
+      "firma": "c4ce5e8a49b1ea7680ee05e46ce91da1bc9ddc0762b703cbed7f587feed015fa",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-SK47-8R2W-V2LM-2SG7": {
+      "firma": "848be085672b303d816f07e6a265b7c8f3d8d2691e18c86bc6e4c2172805828b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-U58E-84B8-3X25-YFEP": {
+      "firma": "550dd4d5b84df149a6ef635396c4c66b762449056e6e639fc6880fdd0dfbc8ad",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-4UY7-SCSJ-XLNP-QT8F": {
+      "firma": "c6776f9c2b7f7bbe4cf2c3f5419b6d9c10041713488f191bdd426a2a3665ff99",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-EL9E-PVA8-WXZN-FSWK": {
+      "firma": "1001b57e31c9d0d148fd8f76f233113194f7441487b52576e1c180f4cde422b1",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-AS4X-VPHD-FU8W-NZPD": {
+      "firma": "c4ca0c22c7c8376373db3c48f0b78209086941cde0e4ed48fb789098c30df389",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-DENJ-U2T3-SD2L-AZEW": {
+      "firma": "327e21ea6bd03f13846f8205b7d27b1b1b17b2dac6b21bb7f1ca02d983229243",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-KJNP-G6CB-LAFB-6W3G": {
+      "firma": "fbe887bc1ad8ba290bb267946c239e2569cfab81457802bdef196df7f3b6a20e",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-78KS-6973-FXAX-6C86": {
+      "firma": "8393f69af1e386f96d5e004208dc920b991e6c10d7b66ff769c62ba906a1b186",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-7ZR7-DJSF-PCGV-ZUGJ": {
+      "firma": "bd4a236c767a81c49fc534484b1bffec4004bb61f149ddd7f6c6397cd6f01e6b",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-9PXV-QP96-8N84-DVW5": {
+      "firma": "26ee977e47b11fac7e9199fc6c32abac3a63cb3b15f031593b2ee9fe8041bfcd",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-BJZT-N7LM-TSGL-J4NH": {
+      "firma": "fa193add8cfcbfad8a37ab924fde15599a59e7c042604d2275c3d80e0cbc47ce",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-RQG6-PKJM-XK74-JYPY": {
+      "firma": "c47f3205c7d63e16830af88c0a74e222456519832859190d3f37ee4eba317704",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-ACCR-BERZ-VE3H-3CF6": {
+      "firma": "704aeab971e0b75963fd0810ce2cb44a45ad31f8f8b47aeb8c3979293b66de12",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-H7RA-FUD5-GR2R-3JXD": {
+      "firma": "225a786b3d3e511f7fb68c4b12f4139073f01cf45167d926652261006b647a15",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-NKD2-UHH8-8JX5-DG76": {
+      "firma": "6398ef72cf7355387d27cf82bb2ceb2bab8a97a6640f3ed522e45b9b4b5b95c8",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    },
+    "ELITE-HJ9H-ARRF-6D5S-T4SF": {
+      "firma": "345148da36e0ce4c3232bfc27d7866f445a971fb7ecf1281b08c402c85b81365",
+      "stato": "attiva",
+      "creata": "",
+      "note": ""
+    }
+  }
+}
