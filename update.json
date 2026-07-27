@@ -1,11 +1,11 @@
 {
-  "product": "Elite Beach Balancer",
-  "version": "v1.1.0",
-  "notes": "Nuovi temi: Mediterraneo, Azzurro Spiaggia, Bianco Elegante, Serra/Verde. Selettore a tendina con 6 temi.",
+  "product": "Beach Balancer Pro",
+  "version": "v1.3.0",
+  "notes": "Correzioni critiche: finestre visibili (bug 'non parte'), auto-update Windows robusto, URL repo allineato, cartella dati unificata, versione tracciata.",
   "windows": {
     "exe": "BeachBalancer.exe",
     "updater": "EliteBeachBalancerUpdater.exe",
-    "release_url": "https://github.com/quadrellif90-collab/elite-beach-balancer-dist/releases/download/v1.1.0/BeachBalancer.exe",
-    "updater_url": "https://github.com/quadrellif90-collab/elite-beach-balancer-dist/releases/download/v1.1.0/EliteBeachBalancerUpdater.exe"
+    "release_url": "https://github.com/quadrellif90-collab/elite-beach-balancer-dist/releases/download/v1.3.0/BeachBalancer.exe",
+    "updater_url": "https://github.com/quadrellif90-collab/elite-beach-balancer-dist/releases/download/v1.3.0/EliteBeachBalancerUpdater.exe"
   }
 }
