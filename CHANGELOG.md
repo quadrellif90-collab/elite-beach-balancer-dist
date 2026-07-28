@@ -4,6 +4,32 @@ Tutte le modifiche rilevanti a questo progetto sono documentate in questo file.
 Il formato è ispirato a [Keep a Changelog](https://keepachangelog.com/),
 il versioning a [SemVer](https://semver.org/lang/it/).
 
+## [1.3.0] - 2026-07-27
+
+### Corretto
+- **Bug 'non parte' su Windows**: le finestre di attivazione e wizard ora appaiono
+  correttamente (rimosso `transient()` su root nascosta, forzata visibilità con
+  `deiconify()`/`lift()`/`focus_force()`).
+- **Auto-update robusto**: sostituzione dell'EXE via batch replace-and-restart
+  invece di `os.rename()`/`shutil.copy2()` sull'exe in esecuzione (causava
+  "file in uso" su Windows).
+- **URL update corretto**: `main.py` ora usa `GITHUB_USER/GITHUB_REPO` da
+  `elite_config` (puntava a `beach-balancer` invece di `elite-beach-balancer-dist`).
+
+### Modificato
+- **Cartella dati unificata**: `bootstrap.py` e `main.py` ora usano
+  `appinfo.APP_DIR_NAME` ("Beach Balancer Pro") invece di hardcodare
+  "Beach Balancer". DB, config, licenza, libs tutti nella stessa cartella.
+- **Nome prodotto unificato**: `elite_config.PRODUCT_NAME = "Beach Balancer Pro"`
+  (coerente con `appinfo.APP_NAME`). Titoli UI e messaggi usano la costante.
+- **version.txt tracciato**: rimosso da `.gitignore`, ora fonte di verità
+  per `APP_VERSION` (1.3.0).
+- **Dependency check**: `fitz` (PyMuPDF) spostato da richiesti a opzionali
+  (coerente con `bootstrap.COMPONENTI_BASE`).
+- **Export JSON**: `'versione': APP_VERSION` invece di `'1.0'` hardcoded.
+- **generate_keys.py**: rileva automaticamente cartella `-dist` per scrivere
+  `licenses.json`; supporta `--dist`.
+
 ## [1.1.0] - 2026-07-21
 
 ### Aggiunto
@@ -32,7 +58,6 @@ il versioning a [SemVer](https://semver.org/lang/it/).
   (`EliteBeachBalancerUpdater.exe`) senza token.
 
 ### Qualità
-- Build PyInstaller onefile per app e updater (`BeachBalancer.spec`,
-  `EliteBeachBalancerUpdater.spec`).
-- `models/license.py` con API `activate_key()` / `get_status()`.
+- Build PyInstaller onefile per app e updater.
+- `licenza.py` con API `activate_key()` / `get_status()`.
 - `generate_keys.py` per la generazione delle 100 chiavi con metadati.

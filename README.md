@@ -1,8 +1,8 @@
-# 🏖️ Elite Beach Balancer
+# 🏖️ Beach Balancer Pro
 
 **Il bilanciatore di ombrelloni e lettini per stabilimenti balneari.**
 
-Elite Beach Balancer è un'applicazione desktop (Windows) pensata per assegnare
+Beach Balancer Pro è un'applicazione desktop (Windows) pensata per assegnare
 e bilanciare automaticamente ombrelloni e lettini sulla spiaggia in base a
 criteri configurabili (vicinanza al mare, file, disponibilità, clienti). Tutto
 in un'unica interfaccia semplice e veloce.
@@ -21,7 +21,7 @@ in un'unica interfaccia semplice e veloce.
 - **Prenotazioni e arrivi** con import CSV e da documento (**OCR**).
 - **Esportazione** in Excel (`.xlsx`), PDF, JSON e XML.
 - **Wizard di prima configurazione** (spiagge, cartelle, motore OCR).
-- **Tema chiaro (Spiaggia)** e **scuro (Notte)**, persistito.
+- **6 temi grafici**: Scuro, Chiaro, Mediterraneo, Azzurro Spiaggia, Bianco Elegante, Serra/Verde.
 - **Aggiornamenti automatici** direttamente da GitHub (nessun download manuale).
 
 ---
@@ -39,15 +39,15 @@ in un'unica interfaccia semplice e veloce.
 
 ### Aggiornamenti
 
-Dalla barra laterale premi **🔄 Aggiorna**: l'updater esterno
-(`EliteBeachBalancerUpdater.exe`) scarica l'ultima versione da GitHub e
-sostituisce l'app automaticamente. Nessun download manuale.
+Dalla barra laterale premi **🔄 Aggiorna**: l'app scarica l'ultima versione
+da GitHub e la sostituisce automaticamente (batch replace-and-restart su Windows,
+nessun errore "file in uso"). Nessun download manuale.
 
 ---
 
 ## 🔑 Licenza
 
-Elite Beach Balancer è un **prodotto commerciale con licenza proprietaria**.
+Beach Balancer Pro è un **prodotto commerciale con licenza proprietaria**.
 Vedi il file [`LICENSE`](LICENSE) per i termini completi.
 
 - Ogni licenza è valida per **un singolo computer / installazione**.
@@ -71,7 +71,8 @@ Vedi il file [`LICENSE`](LICENSE) per i termini completi.
 
 ## 🛠️ Per gli sviluppatori
 
-Il progetto è scritto in Python (Tkinter) con database SQLite.
+Il progetto è scritto in Python (Tkinter) con database SQLite. I sorgenti sono
+nel repo privato: `quadrellif90-collab/elite-beach-balancer-gest`.
 
 ```bash
 pip install -r requirements.txt
@@ -79,18 +80,36 @@ python main.py            # avvio in modalità sorgente
 python generate_keys.py   # (solo vendor) genera le chiavi di licenza
 ```
 
-Build dell'eseguibile:
-
+Build dell'eseguibile (CLI PyInstaller, senza .spec):
 ```bat
-pyinstaller BeachBalancer.spec --noconfirm            # app
-pyinstaller EliteBeachBalancerUpdater.spec --noconfirm  # updater
+python -m PyInstaller --onefile --windowed --name BeachBalancer ^
+    --add-data "version.txt;." --add-data "licenses.json;." ^
+    --add-data "README_ELITE.md;." ^
+    --collect-all numpy --collect-all pandas --collect-all openpyxl ^
+    --collect-all fpdf2 --collect-all PIL ^
+    --hidden-import tkinter ... main.py
 ```
 
 ---
 
 ## 📝 Changelog
 
-### v1.0.0
+### v1.3.0 (2026-07-27)
+- **Corretto bug 'non parte'**: finestre di attivazione e wizard ora visibili su Windows.
+- **Auto-update robusto**: usa script batch replace-and-restart (niente 'file in uso').
+- **URL repo allineato**: update punta a elite-beach-balancer-dist.
+- **Cartella dati unificata**: DB, config, licenza, libs tutti in 'Beach Balancer Pro'.
+- **Nome prodotto unificato**: Beach Balancer Pro in tutti i moduli.
+- **version.txt tracciato**: fonte di verità per APP_VERSION (1.3.0).
+- **Dependency check**: fitz (PyMuPDF) allineato tra opzionali.
+- **Export JSON**: usa APP_VERSION invece di '1.0' hardcoded.
+
+### v1.1.0 (2026-07-21)
+- 4 nuovi temi grafici: Mediterraneo, Azzurro Spiaggia, Bianco Elegante, Serra/Verde.
+- Selettore tema a tendina nell'header e nella sidebar.
+- version.txt nel pacchetto distribuito.
+
+### v1.0.0 (2026-07-20)
 - Rilascio iniziale pubblico.
 - Allocatore con oltre 26 strategie di bilanciamento.
 - Gestione spiagge/settori, prenotazioni e arrivi.
@@ -100,4 +119,4 @@ pyinstaller EliteBeachBalancerUpdater.spec --noconfirm  # updater
 
 ---
 
-© 2026 Elite Beach Balancer - Tutti i diritti riservati.
+© 2026 Beach Balancer Pro - Tutti i diritti riservati.
