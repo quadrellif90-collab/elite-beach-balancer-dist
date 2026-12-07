@@ -1,0 +1,26 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: update.json e version.txt devono combaciare col tag
+        run: |
+          tag="${GITHUB_REF_NAME}"
+          ver="${tag#v}"
+          file_ver="$(tr -d '[:space:]' < version.txt)"
+          json_ver="$(python3 -c 'import json;print(json.load(open("update.json"))["version"].lstrip("v"))')"
+          echo "tag=$ver version.txt=$file_ver update.json=$json_ver"
+          [ "$ver" = "$file_ver" ] || { echo "::error::version.txt non combacia col tag"; exit 1; }
+          [ "$ver" = "$json_ver" ] || { echo "::error::update.json non combacia col tag"; exit 1; }
