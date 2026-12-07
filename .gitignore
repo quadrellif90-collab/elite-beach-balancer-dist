@@ -1,0 +1,3 @@
+# Gli eseguibili viaggiano come asset delle Release (vedi update.json), non in git.
+*.exe
+Thumbs.db
